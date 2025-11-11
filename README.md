@@ -1,0 +1,1 @@
+# seclipse-registry-protocol
